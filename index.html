@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klakito: yapay zekâyı anlatan buz küpü</title>
+<meta name="description" content="Klakito, yapay zekânın tuhaf hikâyelerini anlatan bıkkın bir buz küpü. Eriyene kadar.">
+<meta name="theme-color" content="#CFE3F6">
+<link rel="canonical" href="https://klakito.com/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Klakito">
+<meta property="og:description" content="Yapay zekâyı anlatan buz küpü. Eriyene kadar.">
+<meta property="og:url" content="https://klakito.com/">
+<meta property="og:image" content="https://klakito.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+  <section class="giris">
+    <div class="metin">
+      <h1 class="yazi buyuk" data-yazi="KLAKITO"><span>Klakito</span><canvas aria-hidden="true"></canvas></h1>
+      <p class="ana">Yapay zekâyı anlatan bir buz küpü. Eriyene kadar.</p>
+      <p class="sayac"><span id="sure">0 saniyedir eriyor</span>. Sen sayfayı açtığından beri.</p>
+      <noscript><p>Klakito'nun kıpırdaması için JavaScript gerekiyor. Yazıları yine de okuyabilirsin.</p></noscript>
+    </div>
+    <button id="kup" type="button" aria-label="Klakito'ya dokun">
+      <canvas id="c" width="760" height="940"></canvas>
+      <span id="soz" role="status"></span>
+    </button>
+  </section>
+
+  <section class="hikaye">
+    <img src="img/tetris.webp" width="900" height="1108" alt="Klakito, duraklatılmış bir blok oyununa bakıyor. Ekranın köşesini örümcek ağı bağlamış." loading="lazy">
+    <div>
+      <h2 class="yazi" data-yazi="KAYBETMEMEK|İÇİN DURAKLATTI"><span>Kaybetmemek için duraklattı</span><canvas aria-hidden="true"></canvas></h2>
+      <p>2013'te bir programcı, eski konsol oyunlarını kendi kendine oynayan bir program yazdı. Program Tetris'te kaybetmesine bir parça kala oyunu duraklattı. Bir daha da açmadı.</p>
+      <p class="der">Ben de erirken denedim. Bende çalışmıyor.</p>
+      <p class="kaynak">Kaynak: <a href="http://tom7.org/mario/mario.pdf">Tom Murphy VII'nin makalesi (İngilizce, PDF)</a></p>
+    </div>
+  </section>
+
+  <section class="hikaye ters">
+    <img src="img/kurt-kopek.webp" width="1500" height="707" alt="Klakito'nun çizimi: karlı manzaradan çıkan ok kurt, karsız manzaradan çıkan ok köpek yazısına gidiyor." loading="lazy">
+    <div>
+      <h2 class="yazi" data-yazi="KURDA DEĞİL,|KARA BAKIYORDU"><span>Kurda değil, kara bakıyordu</span><canvas aria-hidden="true"></canvas></h2>
+      <p>Bir yapay zekâ kurtla köpeği ayırıyordu, çoğunu da biliyordu. Baktığı şey hayvan değildi: Arkada kar varsa kurt, yoksa köpek diyordu. Araştırmacılar onu bilerek böyle eğitmişti; insanlar farkı görecek mi diye.</p>
+      <p class="der">Bana baksa, kurt der.</p>
+      <p class="kaynak">Kaynak: <a href="https://arxiv.org/pdf/1602.04938">Ribeiro, Singh ve Guestrin, 2016, bölüm 6.4 (İngilizce, PDF)</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <h2 class="yazi" data-yazi="YAKINDA VİDEOLARI DA VAR" data-hiza="orta"><span>Yakında videoları da var</span><canvas aria-hidden="true"></canvas></h2>
+  <p>Klakito kurgusal bir karakter. Anlattığı olaylar gerçek, kaynakları yanında.</p>
+</footer>
+<script src="klakito.js"></script>
+</body>
+</html>
