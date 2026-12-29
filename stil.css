@@ -27,6 +27,9 @@ a:focus-visible, button:focus-visible { outline: 4px solid var(--altin); outline
 .kaynak { font-size: .95rem; }
 footer { padding-block: clamp(3rem, 8vw, 6rem) 3rem; text-align: center; }
 footer p { margin-inline: auto; }
+.hesaplar { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; margin: .5rem 0 2rem; }
+.hesaplar a { padding: .6em 1.3em; font-weight: 700; color: var(--murekkep); text-decoration: none; background: #fff; border: 3px solid var(--murekkep); border-radius: 14px 18px 12px 20px; }
+.hesaplar a:hover { background: var(--altin); }
 @media (max-width: 800px) {
   .giris, .hikaye, .hikaye.ters { grid-template-columns: 1fr; }
   .giris { min-height: 0; padding-top: 1.5rem; gap: 0; }
